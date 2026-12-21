@@ -52,7 +52,7 @@ La clave **nunca** está en la página: vive como variable de entorno en Netlify
 
 ### 1. Obtener la clave de IA (gratis)
 1. Entra a **https://build.nvidia.com** y crea tu cuenta (NVIDIA Developer Program).
-2. Busca el modelo que usarás (marca el filtro **Free Endpoint**). Recomendado: `nvidia/nemotron-3-super-120b-a12b`.
+2. Busca el modelo que usarás (marca el filtro **Free Endpoint**). Recomendado: `nvidia/nemotron-3.5-super-vl-120b-a12b`.
 3. En la página del modelo haz clic en **Get API Key** y copia la clave (`nvapi-...`).
 4. Copia también el **nombre exacto del modelo** que aparece en el ejemplo de código.
 
@@ -80,7 +80,7 @@ La clave **nunca** está en la página: vive como variable de entorno en Netlify
 2. Netlify detecta `netlify.toml` solo. Deja los valores por defecto y pulsa **Deploy**.
 3. Ve a **Site configuration → Environment variables → Add a variable**:
    - `NVIDIA_API_KEY` = tu clave `nvapi-...`
-   - `NVIDIA_MODEL` = el nombre exacto del modelo (opcional; si no lo pones usa `nvidia/nemotron-3-super-120b-a12b`)
+   - `NVIDIA_MODEL` = el nombre exacto del modelo (opcional; si no lo pones usa `nvidia/nemotron-3.5-super-vl-120b-a12b`)
 4. Ve a **Deploys → Trigger deploy → Deploy site** para que tome las variables.
 5. Abre tu sitio, entra a **Tutor IA** y escribe una pregunta. ¡Listo!
 

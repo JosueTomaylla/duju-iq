@@ -10,7 +10,7 @@
 // =====================================================================
 
 const API_URL = "https://integrate.api.nvidia.com/v1/chat/completions";
-const DEFAULT_MODEL = "nvidia/nemotron-3-super-120b-a12b";
+const DEFAULT_MODEL = "nvidia/nemotron-3.5-super-vl-120b-a12b";
 
 // ---------------------------------------------------------------------
 // Instrucciones fijas para cada modo de la IA
@@ -124,6 +124,9 @@ async function llamarModelo(messages, { maxTokens = 700, temperature = 0.4 } = {
       temperature,
       top_p: 0.9,
       stream: false,
+      // Desactiva el "modo pensamiento" de los modelos Nemotron para responder más rápido
+      // (evita que la función de Netlify se quede sin tiempo).
+      chat_template_kwargs: { enable_thinking: false },
     }),
   });
   if (!res.ok) {

@@ -1,9 +1,8 @@
 // =====================================================================
 // Dujú.iQ — Datos de la plataforma
 // IMPORTANTE: estos datos son de referencia para el prototipo.
-// Antes de presentar o publicar, verifica y completa cada campo con la
-// información oficial de cada institución (web oficial / prospecto).
-// Los campos marcados con "[completar]" deben llenarse.
+// Datos tomados de los portales oficiales de admisión (consultados en diciembre de 2026).
+// Actualízalos cada vez que las instituciones publiquen un nuevo proceso.
 // =====================================================================
 
 // Áreas académicas (se usan en perfil, práctica y progreso)
@@ -50,12 +49,12 @@ export const INSTITUCIONES = [
     tipo: "Universidad",
     gestion: "Pública",
     region: "Cusco",
-    ciudad: "Cusco",
-    web: "https://www.unsaac.edu.pe",
-    modalidades: "Examen ordinario, primera oportunidad, centro preuniversitario y otras [verificar]",
-    areasExamen: "Razonamiento matemático, razonamiento verbal y conocimientos según el grupo de la carrera [verificar]",
-    fechas: "[completar con el cronograma oficial]",
-    costo: "Pública: sin pensión de enseñanza; consultar tasas de admisión [verificar]",
+    ciudad: "Cusco (con filiales en otras provincias)",
+    web: "https://admision.unsaac.edu.pe",
+    modalidades: "Examen ordinario; Primera Oportunidad (para estudiantes de 5.º de secundaria); Centro Preuniversitario (CEPRU); y modalidades especiales: traslados, deportistas destacados, personas con discapacidad, víctimas del terrorismo / PIR y convenios",
+    areasExamen: "Examen de conocimientos según el área de la carrera; el temario oficial está en la sección «Temario» del portal de admisión",
+    fechas: "Dos procesos al año (2026-I: febrero; 2025-II: julio-agosto). Revisa el cronograma vigente en admision.unsaac.edu.pe",
+    costo: "Universidad pública: sin pensión de enseñanza. La inscripción al examen tiene un costo (en 2024 fue S/ 300 para el ordinario); confirma el monto vigente en el portal",
   },
   {
     id: "unamba",
@@ -64,26 +63,26 @@ export const INSTITUCIONES = [
     tipo: "Universidad",
     gestion: "Pública",
     region: "Apurímac",
-    ciudad: "Abancay",
-    web: "https://www.unamba.edu.pe",
-    modalidades: "Examen ordinario, centro preuniversitario y otras [verificar]",
-    areasExamen: "Aptitud académica y conocimientos [verificar]",
-    fechas: "[completar con el cronograma oficial]",
-    costo: "Pública: sin pensión de enseñanza; consultar tasas de admisión [verificar]",
+    ciudad: "Abancay (Ciudad Universitaria de Tamburco) y filiales",
+    web: "https://admision.unamba.edu.pe",
+    modalidades: "Examen ordinario; extraordinario (Primera Opción para 5.º de secundaria, primeros puestos, titulados, traslados, deportistas, personas con discapacidad, PIR / víctimas del terrorismo, convenio COAR Apurímac); y Centro Preuniversitario (CPU-UNAMBA)",
+    areasExamen: "Examen de conocimientos para egresados de secundaria (EBR y CEBA); consulta el temario en el portal de admisión",
+    fechas: "Último ordinario: 23 de agosto de 2026 (proceso 2026-II). Revisa la convocatoria 2027 en admision.unamba.edu.pe",
+    costo: "Universidad pública: sin pensión de enseñanza. Inscripción al ordinario 2026-II: S/ 220 (Banco de la Nación o Págalo.pe, código 01202). Requisitos: copia de DNI, certificado de 1.º a 5.º de secundaria, voucher y declaración jurada",
   },
   {
     id: "instituto",
-    nombre: "Instituto de Educación Superior de tu región [completar]",
-    corto: "Instituto",
+    nombre: "IESTP «Abancay» (Instituto de Educación Superior Tecnológico Público)",
+    corto: "IESTP Abancay",
     tipo: "Instituto",
     gestion: "Pública",
-    region: "[completar]",
-    ciudad: "[completar]",
-    web: "",
-    modalidades: "[completar]",
-    areasExamen: "[completar]",
-    fechas: "[completar]",
-    costo: "[completar]",
+    region: "Apurímac",
+    ciudad: "Abancay",
+    web: "https://iestpabancay.edu.pe",
+    modalidades: "Examen ordinario (una vez al año) y exoneración",
+    areasExamen: "Conocimientos y aptitudes básicas; nota mínima aprobatoria 11 (escala vigesimal)",
+    fechas: "Proceso 2026: inscripciones en marzo, en el mismo instituto. Revisa la convocatoria vigente",
+    costo: "Inscripción al examen 2026: S/ 190",
   },
 ];
 
@@ -105,7 +104,7 @@ export const CARRERAS = [
   { nombre: "Turismo", intereses: ["negocios", "arte"], areas: ["com", "soc"], ofertas: ["unsaac"] },
   { nombre: "Arquitectura", intereses: ["arte", "construccion"], areas: ["mat"], ofertas: ["unsaac"] },
   { nombre: "Ciencias de la Comunicación", intereses: ["arte", "social"], areas: ["com"], ofertas: ["unsaac"] },
-  { nombre: "Computación e Informática (técnica)", intereses: ["tecnologia"], areas: ["mat"], ofertas: ["instituto"] },
+  { nombre: "Carreras técnicas de computación e informática", intereses: ["tecnologia"], areas: ["mat"], ofertas: ["instituto"] },
 ];
 
 // Test vocacional: cada opción suma puntos a intereses
